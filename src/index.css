@@ -1,0 +1,27 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-wood-dark: #1a1008;
+  --color-wood-mid: #2a1d14;
+  --color-wood-plank1: #3d2b1f;
+  --color-wood-plank2: #4a3428;
+  --color-wood-counter-light: #9d7f55;
+  --color-wood-counter: #8b6f47;
+  --color-wood-counter-dark: #6b5030;
+  --color-noren: #8b2020;
+  --color-noren-dark: #5c1414;
+  --color-gold: #ffd700;
+  --color-tan: #c8a86e;
+  --color-belt: #111108;
+  --font-pixel: 'Press Start 2P', monospace;
+}
+
+* {
+  image-rendering: pixelated;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
